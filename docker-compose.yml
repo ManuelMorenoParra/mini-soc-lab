@@ -1,0 +1,16 @@
+services:
+  api-vulnerable:
+    build: ./app-vulnerable
+    container_name: lab-api-vulnerable
+    ports:
+      - "127.0.0.1:5000:5000"
+    volumes:
+      - ./logs:/app/logs
+      
+  api-hardened:
+    build: ./app-hardened
+    container_name: lab-api-hardened
+    ports:
+      - "127.0.0.1:5001:5000"
+    volumes:
+      - ./logs:/app/logs

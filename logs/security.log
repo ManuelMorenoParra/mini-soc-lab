@@ -1,0 +1,39 @@
+2026-12-23 15:07:39,469 | INFO | [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://172.18.0.2:5000
+2026-12-23 15:07:39,470 | INFO | [33mPress CTRL+C to quit[0m
+2026-12-23 15:08:19,561 | WARNING | LOGIN_FAILED user=admin ip=172.18.0.1
+2026-12-23 15:08:19,562 | INFO | 172.18.0.1 - - [23/Dec/2026 15:08:19] "[31m[1mPOST /login HTTP/1.1[0m" 401 -
+2026-12-23 15:08:30,062 | INFO | 172.18.0.1 - - [23/Dec/2026 15:08:30] "[33mGET / HTTP/1.1[0m" 404 -
+2026-12-23 15:08:40,032 | INFO | 172.18.0.1 - - [23/Dec/2026 15:08:40] "[31m[1mPOST /login HTTP/1.1[0m" 400 -
+2026-12-23 15:09:15,419 | INFO | 172.18.0.1 - - [23/Dec/2026 15:09:15] "[33mGET / HTTP/1.1[0m" 404 -
+2026-12-23 15:09:15,484 | INFO | 172.18.0.1 - - [23/Dec/2026 15:09:15] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2026-12-23 15:14:19,639 | INFO | LOGIN_SUCCESS user=admin' --  ip=172.18.0.1
+2026-12-23 15:14:19,640 | INFO | 172.18.0.1 - - [23/Dec/2026 15:14:19] "POST /login HTTP/1.1" 200 -
+2026-12-23 15:14:42,093 | INFO | LOGIN_SUCCESS user=admin' --  ip=172.18.0.1
+2026-12-23 15:14:42,093 | INFO | 172.18.0.1 - - [23/Dec/2026 15:14:42] "POST /login HTTP/1.1" 200 -
+2026-12-23 15:14:45,575 | INFO | 172.18.0.1 - - [23/Dec/2026 15:14:45] "[31m[1mGET /login HTTP/1.1[0m" 405 -
+2026-12-23 15:28:16,170 | INFO | LOGIN_SUCCESS user=admin' --  ip=172.18.0.1
+2026-12-23 15:28:16,170 | INFO | 172.18.0.1 - - [23/Dec/2026 15:28:16] "POST /login HTTP/1.1" 200 -
+2026-12-23 15:30:37,870 | INFO | LOGIN_SUCCESS user=admin' --  ip=172.18.0.1
+2026-12-23 15:30:37,870 | INFO | 172.18.0.1 - - [23/Dec/2026 15:30:37] "POST /login HTTP/1.1" 200 -
+2026-12-23 15:32:28,460 | INFO | LOGIN_SUCCESS user=admin' --  ip=172.18.0.1
+2026-12-23 15:32:28,460 | INFO | 172.18.0.1 - - [23/Dec/2026 15:32:28] "POST /login HTTP/1.1" 200 -
+2026-12-23 15:48:23,775 | INFO | [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://172.18.0.3:5000
+2026-12-23 15:48:23,775 | INFO | [33mPress CTRL+C to quit[0m
+2026-12-23 15:48:42,658 | WARNING | LOGIN_FAILED user=admin' --  ip=172.18.0.1
+2026-12-23 15:48:42,658 | INFO | 172.18.0.1 - - [23/Dec/2026 15:48:42] "[31m[1mPOST /login HTTP/1.1[0m" 401 -
+2026-12-23 15:49:07,860 | WARNING | LOGIN_FAILED user=admin' --  ip=172.18.0.1
+2026-12-23 15:49:07,861 | INFO | 172.18.0.1 - - [23/Dec/2026 15:49:07] "[31m[1mPOST /login HTTP/1.1[0m" 401 -
+2026-12-23 15:49:48,075 | WARNING | LOGIN_FAILED user=admin' --  ip=172.18.0.1
+2026-12-23 15:49:48,076 | INFO | 172.18.0.1 - - [23/Dec/2026 15:49:48] "[31m[1mPOST /login HTTP/1.1[0m" 401 -
+2026-12-23 15:51:47,430 | WARNING | LOGIN_FAILED user=admin' --  ip=172.18.0.1
+2026-12-23 15:51:47,431 | INFO | 172.18.0.1 - - [23/Dec/2026 15:51:47] "[31m[1mPOST /login HTTP/1.1[0m" 401 -
+2026-12-23 15:54:14,026 | WARNING | LOGIN_FAILED user=admin' --  ip=172.18.0.1
+2026-12-23 15:54:14,026 | INFO | 172.18.0.1 - - [23/Dec/2026 15:54:14] "[31m[1mPOST /login HTTP/1.1[0m" 401 -
+2026-12-23 15:57:55,975 | WARNING | LOGIN_FAILED user=admin' --  ip=172.18.0.1
+2026-12-23 15:57:55,976 | INFO | 172.18.0.1 - - [23/Dec/2026 15:57:55] "[31m[1mPOST /login HTTP/1.1[0m" 401 -
